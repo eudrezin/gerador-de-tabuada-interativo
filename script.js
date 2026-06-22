@@ -7,10 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const limparBtn = document.getElementById('limpar');
     const resultado = document.getElementById('resultado');
 
-    // Valida se o número é inteiro entre 1 e 10
+    // Valida se o número é inteiro entre 1 e 100
     function validaNumero(n) {
         const num = Number(n);
-        return Number.isInteger(num) && num >= 1 && num <= 10;
+        return Number.isInteger(num) && num >= 1 && num <= 100;
     }
 
     // Gera a tabuada
@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
         resultado.innerHTML = '';
         const num = Number(n);
 
-        for (let i = 1; i <= 10; i++) {
+        for (let i = 1; i <= 100; i++) {
             const line = document.createElement('div');
             line.className = 'line';
             line.textContent = `${num} x ${i} = ${num * i}`;
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (!val || !validaNumero(val)) {
             resultado.innerHTML = `
-                <div class="error">Por favor, insira um número inteiro entre 1 e 10.</div>
+                <div class="error">Por favor, insira um número inteiro entre 1 e 100.</div>
             `;
             return;
         }
